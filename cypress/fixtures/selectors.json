@@ -1,0 +1,22 @@
+{
+  "isMojo": {
+    "useremailFld": "input#useremail", 
+    "otpFld": "input#userotp",  
+    "verifyBtn": "button:contains('Verify')",           
+    "firstName": "input#name",
+    "lastName": "input#last_name",
+    "dob": "input#date",
+    "nationality": "select#nationality",
+    "countryCode": "select#country_code",
+    "phoneNumber": "input#phonenumber",
+    "parentEmail": "input#parent_email",
+    "parentNumber": "input#parent_number",  
+    "cgpa": "input#last_grade", 
+    "currentGrade": "select#current_grade",
+    "schoolName": "input#school_name",
+    "hobbies": "input#hobbies",
+    "residenceCountry": "select#residence_country",
+    "city": "input#city",
+    "promoCode": "input#couponcode"
+  }
+}
